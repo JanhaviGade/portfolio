@@ -1,172 +1,280 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Janhavi Gade | Portfolio</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation -->
-    <nav>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+<!-- Navbar -->
+<nav class="navbar">
+    <a href="#home" class="logo">
+        <span>JG</span> Janhavi Gade
+    </a>
 
-    <div class="container">
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
 
-        <!-- Home Section -->
-        <header id="home">
-            <h1 class="name">Hi, I'm Janhavi Gade</h1>
+    <a href="Resume.pdf" class="nav-btn" download>
+        Download Resume ↓
+    </a>
+</nav>
 
-            <p class="tagline">
-                Aspiring Software Developer 🚀
-            </p>
+<!-- Hero Section -->
+<header id="home" class="hero">
 
-            <p>
-                Computer Science Engineering Student |
-                Passionate About Software Development
-            </p>
+    <div class="hero-content">
 
-            <a href="#projects" class="btn">View My Projects</a>
-            <a href="#contact" class="btn">Contact Me</a>
-        </header>
+        <span class="hello">👋 Hello, I'm</span>
 
-        <!-- About Section -->
-        <section id="about">
+        <h1>Janhavi <span>Gade</span></h1>
 
-            <h2>About Me</h2>
+        <h2>B.Tech CSE Student | Aspiring Software Developer</h2>
 
-            <p>
-                I am a B.Tech Computer Science and Engineering student
-                passionate about software development, programming
-                and problem solving.
+        <p>
+            Passionate about building real-world solutions using
+            Java, Python and AI/ML. I love working on impactful
+            projects and exploring new technologies.
+        </p>
 
-                I have knowledge of Java, Python, Web Development
-                and Database Management.
+        <div class="hero-buttons">
+            <a href="#projects" class="primary-btn">
+                View Projects →
+            </a>
 
-                I enjoy learning new technologies and developing
-                real-world projects. Currently, I am improving my
-                technical skills and preparing for software
-                developer opportunities.
-            </p>
+            <a href="Resume.pdf" download class="secondary-btn">
+                ↓ Download Resume
+            </a>
+        </div>
 
-        </section>
+        <div class="social-links">
+            <a href="https://github.com/JanhaviGade"
+               target="_blank">GitHub</a>
 
-        <!-- Skills Section -->
-        <section id="skills">
+            <a href="https://linkedin.com/in/janhavigade"
+               target="_blank">LinkedIn</a>
 
-            <h2>My Skills</h2>
-
-            <ul>
-                <li>Java</li>
-                <li>Python</li>
-                <li>C++</li>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>MySQL</li>
-                <li>Firebase</li>
-                <li>Git & GitHub</li>
-                <li>Problem Solving</li>
-                <li>DSA</li>
-            </ul>
-
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects">
-
-            <h2>My Projects</h2>
-
-            <div class="project-card">
-                <h3>AI-Based Crop Disease Detection</h3>
-
-                <p>
-                    An AI-based agricultural project that focuses
-                    on crop disease detection and crop loss prediction
-                    using machine learning and image processing.
-                </p>
-
-                <p><strong>Technologies:</strong> Python, Flask,
-                    TensorFlow, OpenCV, MySQL</p>
-            </div>
-
-            <div class="project-card">
-                <h3>Real-Time Live Bus Tracking System</h3>
-
-                <p>
-                    A real-time college bus tracking system that
-                    helps students track the live location of
-                    college buses.
-                </p>
-
-                <p><strong>Technologies:</strong> Python, Flask,
-                    Firebase, JavaScript, Leaflet.js
-                </p>
-            </div>
-
-            <div class="project-card">
-                <h3>Online Examination System</h3>
-
-                <p>
-                    An online examination platform designed to
-                    conduct tests and manage examination activities.
-                </p>
-
-            </div>
-
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact">
-
-            <h2>Contact Me</h2>
-
-            <p>
-                Email:
-                <a href="mailto:gadejanhavi65@gmail.com">
-                    gadejanhavi65@gmail.com
-                </a>
-            </p>
-
-            <div class="buttons">
-
-                <a href="Resume.pdf" class="btn" download>
-                    Download Resume
-                </a>
-
-                <a href="https://linkedin.com/in/janhavigade"
-                   target="_blank" class="btn">
-                    LinkedIn
-                </a>
-
-                <a href="https://github.com/janhaviGade"
-                   target="_blank" class="btn">
-                    GitHub
-                </a>
-
-            </div>
-
-        </section>
+            <a href="mailto:gadejanhavi65@gmail.com">Email</a>
+        </div>
 
     </div>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Janhavi Gade | All Rights Reserved</p>
-    </footer>
+    <div class="hero-image">
+        <div class="image-circle">
+            <span>JG</span>
+        </div>
+        <div class="floating-star">✦</div>
+    </div>
+
+</header>
+
+<!-- Statistics -->
+<div class="stats">
+
+    <div class="stat-card">
+        <span class="stat-icon">🎓</span>
+        <div>
+            <h3>B.Tech CSE</h3>
+            <p>Adarsh Institute of technology & Research Center, Vita</p>
+        </div>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-icon">📅</span>
+        <div>
+            <h3>7th Semester</h3>
+            <p>2024 – 2027</p>
+        </div>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-icon">💻</span>
+        <div>
+            <h3>3 Projects</h3>
+            <p>Practical Development</p>
+        </div>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-icon">⭐</span>
+        <div>
+            <h3>6.65 CGPA</h3>
+            <p>Academic Performance</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- About -->
+<section id="about" class="section">
+
+    <h2 class="section-title">About <span>Me</span></h2>
+
+    <div class="about-content">
+
+        <div class="about-art">
+            <div class="art-icon">💻</div>
+            <div class="art-text">Learn • Build • Grow</div>
+        </div>
+
+        <div class="about-text">
+
+            <h3>Who Am I?</h3>
+
+            <p>
+                I am a B.Tech Computer Science and Engineering
+                student with a strong interest in software
+                development and Artificial Intelligence.
+
+                I enjoy learning new technologies, building
+                practical projects and solving real-world
+                problems through programming.
+
+                My goal is to grow as a software developer
+                and contribute to innovative technology solutions.
+            </p>
+
+            <div class="about-tags">
+                <span>Problem Solving</span>
+                <span>Project Development</span>
+                <span>Continuous Learning</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section skills-section">
+
+    <h2 class="section-title">My <span>Skills</span></h2>
+
+    <p class="section-subtitle">
+        Technologies and tools I am learning and working with.
+    </p>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">☕ <h3>Java</h3></div>
+        <div class="skill-card">🐍 <h3>Python</h3></div>
+        <div class="skill-card">🌐 <h3>HTML & CSS</h3></div>
+        <div class="skill-card">⚡ <h3>JavaScript</h3></div>
+        <div class="skill-card">🗄️ <h3>MySQL</h3></div>
+        <div class="skill-card">🔥 <h3>Firebase</h3></div>
+        <div class="skill-card">🧠 <h3>Machine Learning</h3></div>
+        <div class="skill-card">🐙 <h3>Git & GitHub</h3></div>
+
+    </div>
+
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section">
+
+    <h2 class="section-title">My <span>Projects</span></h2>
+
+    <p class="section-subtitle">
+        Some projects I have worked on.
+    </p>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <div class="project-icon">🌱</div>
+            <span class="project-status">Current Project</span>
+
+            <h3>Intelligent Crop Loss Prediction</h3>
+
+            <p>
+                An AI-based agricultural decision support system
+                focusing on crop disease detection, weather risks
+                and crop loss prediction.
+            </p>
+
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>TensorFlow</span>
+                <span>OpenCV</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">🚌</div>
+
+            <h3>Real-Time Live Bus Tracking System</h3>
+
+            <p>
+                A college bus tracking system that helps students
+                view live bus locations using GPS and an interactive map.
+            </p>
+
+            <div class="tech-tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>Firebase</span>
+                <span>Leaflet.js</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-icon">📝</div>
+
+            <h3>Online Examination System</h3>
+
+            <p>
+                An online examination platform designed to conduct
+                tests and manage examination activities.
+            </p>
+
+            <div class="tech-tags">
+                <span>Web Development</span>
+                <span>Database</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section contact-section">
+
+    <h2 class="section-title">Let's <span>Connect</span></h2>
+
+    <p>
+        I am open to learning opportunities, internships
+        and software development roles.
+    </p>
+
+    <a href="mailto:gadejanhavi65@gmail.com" class="primary-btn">
+        Contact Me →
+    </a>
+
+    <div class="contact-links">
+        <a href="mailto:gadejanhavi65@gmail.com">Email</a>
+        <a href="https://linkedin.com/in/janhavigade"
+           target="_blank">LinkedIn</a>
+        <a href="https://github.com/JanhaviGade"
+           target="_blank">GitHub</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Janhavi Gade | Designed with 💜</p>
+</footer>
 
 </body>
 </html>
