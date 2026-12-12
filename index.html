@@ -4,19 +4,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Janhavi Gade - B.Tech CSE Student and Aspiring Software Developer">
     <title>Janhavi Gade | Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<!-- Navbar -->
-<nav class="navbar">
-    <a href="#home" class="logo">
-        <span>JG</span> Janhavi Gade
-    </a>
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
 
-    <ul class="nav-links">
+<!-- NAVBAR -->
+<nav class="navbar">
+    <a href="#home" class="logo"><span>JG</span> Janhavi Gade</a>
+
+    <ul class="nav-links" id="navLinks">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
@@ -24,21 +26,19 @@
         <li><a href="#contact">Contact</a></li>
     </ul>
 
-    <a href="Resume.pdf" class="nav-btn" download>
-        Download Resume ↓
-    </a>
+    <a href="Resume.pdf" class="nav-btn" download>Download Resume ↓</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
 </nav>
 
-<!-- Hero Section -->
+<!-- HERO -->
 <header id="home" class="hero">
 
     <div class="hero-content">
-
         <span class="hello">👋 Hello, I'm</span>
 
         <h1>Janhavi <span>Gade</span></h1>
 
-        <h2>B.Tech CSE Student | Aspiring Software Developer</h2>
+        <h2>B.Tech CSE Student | <span id="typing-text"></span></h2>
 
         <p>
             Passionate about building real-world solutions using
@@ -47,48 +47,39 @@
         </p>
 
         <div class="hero-buttons">
-            <a href="#projects" class="primary-btn">
-                View Projects →
-            </a>
-
-            <a href="Resume.pdf" download class="secondary-btn">
-                ↓ Download Resume
-            </a>
+            <a href="#projects" class="primary-btn">View Projects →</a>
+            <a href="Resume.pdf" download class="secondary-btn">↓ Download Resume</a>
         </div>
 
         <div class="social-links">
-            <a href="https://github.com/JanhaviGade"
-               target="_blank">GitHub</a>
-
-            <a href="https://linkedin.com/in/janhavigade"
-               target="_blank">LinkedIn</a>
-
+            <a href="https://github.com/JanhaviGade" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://linkedin.com/in/janhavigade" target="_blank" rel="noopener">LinkedIn</a>
             <a href="mailto:gadejanhavi65@gmail.com">Email</a>
         </div>
-
     </div>
 
     <div class="hero-image">
-        <div class="image-circle">
-            <span>JG</span>
-        </div>
+        <div class="image-circle"><span>JG</span></div>
         <div class="floating-star">✦</div>
+        <div class="floating-dot"></div>
     </div>
 
+    <div class="hero-orb orb-one"></div>
+    <div class="hero-orb orb-two"></div>
 </header>
 
-<!-- Statistics -->
+<!-- STATISTICS -->
 <div class="stats">
 
-    <div class="stat-card">
+    <div class="stat-card reveal">
         <span class="stat-icon">🎓</span>
         <div>
             <h3>B.Tech CSE</h3>
-            <p>Adarsh Institute of technology & Research Center, Vita</p>
+            <p>Adarsh Institute of Technology & Research Centre, Vita</p>
         </div>
     </div>
 
-    <div class="stat-card">
+    <div class="stat-card reveal">
         <span class="stat-icon">📅</span>
         <div>
             <h3>7th Semester</h3>
@@ -96,7 +87,7 @@
         </div>
     </div>
 
-    <div class="stat-card">
+    <div class="stat-card reveal">
         <span class="stat-icon">💻</span>
         <div>
             <h3>3 Projects</h3>
@@ -104,7 +95,7 @@
         </div>
     </div>
 
-    <div class="stat-card">
+    <div class="stat-card reveal">
         <span class="stat-icon">⭐</span>
         <div>
             <h3>6.65 CGPA</h3>
@@ -114,12 +105,12 @@
 
 </div>
 
-<!-- About -->
+<!-- ABOUT -->
 <section id="about" class="section">
 
-    <h2 class="section-title">About <span>Me</span></h2>
+    <h2 class="section-title reveal">About <span>Me</span></h2>
 
-    <div class="about-content">
+    <div class="about-content reveal">
 
         <div class="about-art">
             <div class="art-icon">💻</div>
@@ -127,7 +118,6 @@
         </div>
 
         <div class="about-text">
-
             <h3>Who Am I?</h3>
 
             <p>
@@ -148,49 +138,45 @@
                 <span>Project Development</span>
                 <span>Continuous Learning</span>
             </div>
-
         </div>
 
     </div>
-
 </section>
 
-<!-- Skills -->
+<!-- SKILLS -->
 <section id="skills" class="section skills-section">
 
-    <h2 class="section-title">My <span>Skills</span></h2>
+    <h2 class="section-title reveal">My <span>Skills</span></h2>
 
-    <p class="section-subtitle">
+    <p class="section-subtitle reveal">
         Technologies and tools I am learning and working with.
     </p>
 
     <div class="skills-grid">
-
-        <div class="skill-card">☕ <h3>Java</h3></div>
-        <div class="skill-card">🐍 <h3>Python</h3></div>
-        <div class="skill-card">🌐 <h3>HTML & CSS</h3></div>
-        <div class="skill-card">⚡ <h3>JavaScript</h3></div>
-        <div class="skill-card">🗄️ <h3>MySQL</h3></div>
-        <div class="skill-card">🔥 <h3>Firebase</h3></div>
-        <div class="skill-card">🧠 <h3>Machine Learning</h3></div>
-        <div class="skill-card">🐙 <h3>Git & GitHub</h3></div>
-
+        <div class="skill-card reveal">☕ <h3>Java</h3></div>
+        <div class="skill-card reveal">🐍 <h3>Python</h3></div>
+        <div class="skill-card reveal">🌐 <h3>HTML & CSS</h3></div>
+        <div class="skill-card reveal">⚡ <h3>JavaScript</h3></div>
+        <div class="skill-card reveal">🗄️ <h3>MySQL</h3></div>
+        <div class="skill-card reveal">🔥 <h3>Firebase</h3></div>
+        <div class="skill-card reveal">🧠 <h3>Machine Learning</h3></div>
+        <div class="skill-card reveal">🐙 <h3>Git & GitHub</h3></div>
     </div>
 
 </section>
 
-<!-- Projects -->
+<!-- PROJECTS -->
 <section id="projects" class="section">
 
-    <h2 class="section-title">My <span>Projects</span></h2>
+    <h2 class="section-title reveal">My <span>Projects</span></h2>
 
-    <p class="section-subtitle">
+    <p class="section-subtitle reveal">
         Some projects I have worked on.
     </p>
 
     <div class="projects-grid">
 
-        <div class="project-card">
+        <div class="project-card reveal">
             <div class="project-icon">🌱</div>
             <span class="project-status">Current Project</span>
 
@@ -210,7 +196,7 @@
             </div>
         </div>
 
-        <div class="project-card">
+        <div class="project-card reveal">
             <div class="project-icon">🚌</div>
 
             <h3>Real-Time Live Bus Tracking System</h3>
@@ -228,7 +214,7 @@
             </div>
         </div>
 
-        <div class="project-card">
+        <div class="project-card reveal">
             <div class="project-icon">📝</div>
 
             <h3>Online Examination System</h3>
@@ -245,11 +231,10 @@
         </div>
 
     </div>
-
 </section>
 
-<!-- Contact -->
-<section id="contact" class="section contact-section">
+<!-- CONTACT -->
+<section id="contact" class="section contact-section reveal">
 
     <h2 class="section-title">Let's <span>Connect</span></h2>
 
@@ -264,10 +249,8 @@
 
     <div class="contact-links">
         <a href="mailto:gadejanhavi65@gmail.com">Email</a>
-        <a href="https://linkedin.com/in/janhavigade"
-           target="_blank">LinkedIn</a>
-        <a href="https://github.com/JanhaviGade"
-           target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/janhavigade" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/JanhaviGade" target="_blank" rel="noopener">GitHub</a>
     </div>
 
 </section>
@@ -275,6 +258,211 @@
 <footer>
     <p>© 2026 Janhavi Gade | Designed with 💜</p>
 </footer>
+
+<script>
+
+// ==================================
+// 1. TYPING ANIMATION
+// ==================================
+
+const words = [
+    "Aspiring Software Developer",
+    "Python Learner",
+    "AI/ML Enthusiast",
+    "Problem Solver"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+    const element = document.getElementById("typing-text");
+    const word = words[wordIndex];
+
+    if (!deleting) {
+        element.textContent = word.substring(0, charIndex + 1);
+        charIndex++;
+
+        if (charIndex === word.length) {
+            deleting = true;
+            setTimeout(typeEffect, 1400);
+            return;
+        }
+    } else {
+        element.textContent = word.substring(0, charIndex - 1);
+        charIndex--;
+
+        if (charIndex === 0) {
+            deleting = false;
+            wordIndex = (wordIndex + 1) % words.length;
+        }
+    }
+
+    setTimeout(typeEffect, deleting ? 45 : 90);
+}
+
+typeEffect();
+
+
+// ==================================
+// 2. SCROLL REVEAL
+// ==================================
+
+const revealElements = document.querySelectorAll(".reveal");
+
+const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            observer.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.12 });
+
+revealElements.forEach(element => {
+    revealObserver.observe(element);
+});
+
+
+// ==================================
+// 3. MOBILE NAVIGATION
+// ==================================
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("active");
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+    });
+});
+
+
+// ==================================
+// 4. SCROLL PROGRESS BAR
+// ==================================
+
+const progressBar = document.getElementById("scrollProgress");
+
+window.addEventListener("scroll", () => {
+    const scrollHeight =
+        document.documentElement.scrollHeight - window.innerHeight;
+
+    const progress = scrollHeight > 0
+        ? (window.scrollY / scrollHeight) * 100
+        : 0;
+
+    progressBar.style.width = progress + "%";
+}, { passive: true });
+
+
+// ==================================
+// 5. CURSOR GLOW
+// ==================================
+
+const cursorGlow = document.getElementById("cursorGlow");
+
+if (window.matchMedia("(pointer: fine)").matches) {
+
+    document.addEventListener("mousemove", event => {
+        cursorGlow.style.left = event.clientX + "px";
+        cursorGlow.style.top = event.clientY + "px";
+        cursorGlow.style.opacity = "1";
+    });
+
+    document.addEventListener("mouseleave", () => {
+        cursorGlow.style.opacity = "0";
+    });
+}
+
+
+// ==================================
+// 6. 3D TILT CARDS
+// ==================================
+
+if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+
+    document.querySelectorAll(".project-card, .skill-card").forEach(card => {
+
+        card.addEventListener("mousemove", event => {
+            const rect = card.getBoundingClientRect();
+
+            const x = event.clientX - rect.left;
+            const y = event.clientY - rect.top;
+
+            const rotateX = ((y / rect.height) - 0.5) * -7;
+            const rotateY = ((x / rect.width) - 0.5) * 7;
+
+            card.style.transform =
+                `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-5px)`;
+        });
+
+        card.addEventListener("mouseleave", () => {
+            card.style.transform = "";
+        });
+
+    });
+}
+
+
+// ==================================
+// 7. STATISTICS COUNTER
+// ==================================
+
+const statCounters = document.querySelectorAll(".stat-card h3");
+
+const counterObserver = new IntersectionObserver((entries, observer) => {
+
+    entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+
+        const element = entry.target;
+        const text = element.textContent.trim();
+
+        if (text === "3 Projects") {
+            animateCounter(element, 3, " Projects");
+        }
+
+        if (text === "6.65 CGPA") {
+            animateCounter(element, 6.65, " CGPA", 2);
+        }
+
+        observer.unobserve(element);
+    });
+
+}, { threshold: 0.6 });
+
+statCounters.forEach(counter => {
+    counterObserver.observe(counter);
+});
+
+function animateCounter(element, target, suffix, decimals = 0) {
+
+    const duration = 1400;
+    const start = performance.now();
+
+    function update(now) {
+
+        const progress = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+
+        element.textContent =
+            (target * eased).toFixed(decimals) + suffix;
+
+        if (progress < 1) {
+            requestAnimationFrame(update);
+        }
+    }
+
+    requestAnimationFrame(update);
+}
+
+</script>
 
 </body>
 </html>
